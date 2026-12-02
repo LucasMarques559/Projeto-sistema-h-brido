@@ -1,0 +1,152 @@
+/*
+ * Tema do FocoApp
+ * -----------------------------------------------------
+ * Cores da marca: índigo (primary), verde-água (secondary) e âmbar (tertiary).
+ * Os valores de contraste (WCAG) foram calculados para cada combinação:
+ *  - primary #4F46E5 com texto branco: 6,3:1
+ *  - secondary #14B8A6 com texto escuro (#111827): 7,1:1
+ *  - tertiary #F59E0B com texto escuro (#111827): 8,3:1
+ * Verde-água e âmbar são claros demais para virar texto sobre fundo claro,
+ * por isso no modo claro eles aparecem só como preenchimento (chips, selos),
+ * sempre com texto escuro por cima.
+ */
+
+:root {
+  /* Primária: índigo */
+  --ion-color-primary: #4f46e5;
+  --ion-color-primary-rgb: 79, 70, 229;
+  --ion-color-primary-contrast: #ffffff;
+  --ion-color-primary-contrast-rgb: 255, 255, 255;
+  --ion-color-primary-shade: #463eca;
+  --ion-color-primary-tint: #6159e8;
+
+  /* Secundária: verde-água */
+  --ion-color-secondary: #14b8a6;
+  --ion-color-secondary-rgb: 20, 184, 166;
+  --ion-color-secondary-contrast: #111827;
+  --ion-color-secondary-contrast-rgb: 17, 24, 39;
+  --ion-color-secondary-shade: #12a292;
+  --ion-color-secondary-tint: #2cbfaf;
+
+  /* Terciária: âmbar */
+  --ion-color-tertiary: #f59e0b;
+  --ion-color-tertiary-rgb: 245, 158, 11;
+  --ion-color-tertiary-contrast: #111827;
+  --ion-color-tertiary-contrast-rgb: 17, 24, 39;
+  --ion-color-tertiary-shade: #d88b0a;
+  --ion-color-tertiary-tint: #f6a823;
+
+  /* Cores de estado, escurecidas para passar de 4,5:1 sobre fundo claro */
+  --ion-color-success: #15803d;
+  --ion-color-success-rgb: 21, 128, 61;
+  --ion-color-success-contrast: #ffffff;
+  --ion-color-success-contrast-rgb: 255, 255, 255;
+  --ion-color-success-shade: #127136;
+  --ion-color-success-tint: #2c8d50;
+
+  --ion-color-warning: #b45309;
+  --ion-color-warning-rgb: 180, 83, 9;
+  --ion-color-warning-contrast: #ffffff;
+  --ion-color-warning-contrast-rgb: 255, 255, 255;
+  --ion-color-warning-shade: #9e4908;
+  --ion-color-warning-tint: #bc6422;
+
+  --ion-color-danger: #b91c1c;
+  --ion-color-danger-rgb: 185, 28, 28;
+  --ion-color-danger-contrast: #ffffff;
+  --ion-color-danger-contrast-rgb: 255, 255, 255;
+  --ion-color-danger-shade: #a31919;
+  --ion-color-danger-tint: #c03333;
+
+  /* Cinza para textos secundários (6,2:1 sobre branco) */
+  --ion-color-medium: #5b6170;
+  --ion-color-medium-rgb: 91, 97, 112;
+  --ion-color-medium-contrast: #ffffff;
+  --ion-color-medium-contrast-rgb: 255, 255, 255;
+  --ion-color-medium-shade: #505563;
+  --ion-color-medium-tint: #6b717e;
+
+  /* Fundo levemente acinzentado para os cards brancos se destacarem */
+  --ion-background-color: #f4f5fb;
+  --ion-background-color-rgb: 244, 245, 251;
+  --ion-text-color: #111827;
+  --ion-text-color-rgb: 17, 24, 39;
+  --ion-card-background: #ffffff;
+  --ion-item-background: #ffffff;
+  --ion-toolbar-background: #ffffff;
+  --ion-tab-bar-background: #ffffff;
+
+  /* Raio padrão dos cantos arredondados usado pelos componentes do app */
+  --foco-raio: 16px;
+}
+
+/*
+ * Modo escuro
+ * -----------------------------------------------------
+ * Ativado pela classe .ion-palette-dark no <html>.
+ * O índigo original tem só 3:1 sobre fundo escuro, então aqui usamos tons
+ * mais claros da mesma família, com texto escuro por cima:
+ *  - primary #818CF8: 6,3:1 sobre #121212 e 6,0:1 com texto #111827
+ *  - secondary #2DD4BF: 10,1:1 sobre #121212
+ *  - tertiary #FBBF24: 11,2:1 sobre #121212
+ */
+:root.ion-palette-dark {
+  --ion-color-primary: #818cf8;
+  --ion-color-primary-rgb: 129, 140, 248;
+  --ion-color-primary-contrast: #111827;
+  --ion-color-primary-contrast-rgb: 17, 24, 39;
+  --ion-color-primary-shade: #727bda;
+  --ion-color-primary-tint: #8e98f9;
+
+  --ion-color-secondary: #2dd4bf;
+  --ion-color-secondary-rgb: 45, 212, 191;
+  --ion-color-secondary-contrast: #111827;
+  --ion-color-secondary-contrast-rgb: 17, 24, 39;
+  --ion-color-secondary-shade: #28bba8;
+  --ion-color-secondary-tint: #42d8c5;
+
+  --ion-color-tertiary: #fbbf24;
+  --ion-color-tertiary-rgb: 251, 191, 36;
+  --ion-color-tertiary-contrast: #111827;
+  --ion-color-tertiary-contrast-rgb: 17, 24, 39;
+  --ion-color-tertiary-shade: #dda820;
+  --ion-color-tertiary-tint: #fbc53a;
+
+  --ion-color-success: #4ade80;
+  --ion-color-success-rgb: 74, 222, 128;
+  --ion-color-success-contrast: #111827;
+  --ion-color-success-contrast-rgb: 17, 24, 39;
+  --ion-color-success-shade: #41c371;
+  --ion-color-success-tint: #5ce18d;
+
+  --ion-color-warning: #fbbf24;
+  --ion-color-warning-rgb: 251, 191, 36;
+  --ion-color-warning-contrast: #111827;
+  --ion-color-warning-contrast-rgb: 17, 24, 39;
+  --ion-color-warning-shade: #dda820;
+  --ion-color-warning-tint: #fbc53a;
+
+  --ion-color-danger: #f87171;
+  --ion-color-danger-rgb: 248, 113, 113;
+  --ion-color-danger-contrast: #111827;
+  --ion-color-danger-contrast-rgb: 17, 24, 39;
+  --ion-color-danger-shade: #da6363;
+  --ion-color-danger-tint: #f97f7f;
+
+  /* Cinza claro para textos secundários (7,8:1 sobre #121212) */
+  --ion-color-medium: #a1a7b3;
+  --ion-color-medium-rgb: 161, 167, 179;
+  --ion-color-medium-contrast: #111827;
+  --ion-color-medium-contrast-rgb: 17, 24, 39;
+  --ion-color-medium-shade: #8e939e;
+  --ion-color-medium-tint: #aab0bb;
+
+  --ion-background-color: #121212;
+  --ion-background-color-rgb: 18, 18, 18;
+  --ion-text-color: #f3f4f6;
+  --ion-text-color-rgb: 243, 244, 246;
+  --ion-card-background: #1e1e1e;
+  --ion-item-background: #1e1e1e;
+  --ion-toolbar-background: #1a1a1a;
+  --ion-tab-bar-background: #1a1a1a;
+}

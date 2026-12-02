@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="degrade" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#4F46E5"/>
+      <stop offset="1" stop-color="#3730A3"/>
+    </linearGradient>
+  </defs>
+  <rect width="1024" height="1024" fill="url(#degrade)"/>
+  <g transform="translate(512 512) scale(0.92)">
+    <circle r="340" fill="#FFFFFF"/>
+    <circle r="262" fill="#4F46E5"/>
+    <circle r="184" fill="#FFFFFF"/>
+    <circle r="106" fill="#4F46E5"/>
+    <!-- contorno branco por baixo do check para separá-lo dos anéis -->
+    <path d="M-120 10 L-30 100 L170 -110" fill="none" stroke="#FFFFFF"
+          stroke-width="120" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M-120 10 L-30 100 L170 -110" fill="none" stroke="#14B8A6"
+          stroke-width="72" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>
